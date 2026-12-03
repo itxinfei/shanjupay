@@ -22,3 +22,8 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 
  *.iml;*.idea;*.gitignore;*.sh;*.classpath;*.project;*.settings;target;
+
+# 讲义与图片仅保留本地，不纳入版本控制
+/docs/*
+!/docs/index.html
+!/docs/.nojekyll
